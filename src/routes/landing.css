@@ -133,3 +133,13 @@
   .hj-page { scroll-behavior: auto; }
   .hj-page *, .hj-page *::before, .hj-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+.hj-new h2 { margin: 14px 0 20px; }
+.hj-new-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hj-new-grid svg { width: 22px; height: 22px; margin-bottom: 12px; color: var(--hj-accent); }
+.hj-new-grid h3 { line-height: 1.2; }
+.hj-new-grid p { margin: 16px 0 0; }
+.hj-new-note { margin: 24px 0 0; color: var(--hj-accent); font-size: .88rem; }
+@media (max-width: 860px) {
+  .hj-new-grid { grid-template-columns: 1fr; }
+}

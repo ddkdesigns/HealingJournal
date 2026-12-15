@@ -5,3 +5,5 @@
 - [x] Slim footer added back: Privacy, Terms, Disclaimer, "Message me on Threads. 🖤", copyright; verified desktop/mobile.
 - [x] Place uploaded pocket, phone, and journaling photos into the three existing photo spaces and verify desktop/mobile.
 - [x] Match website branding/icons to the real app logo and set a logo-based shared-link preview; verified logo, icons, metadata, and desktop/mobile layouts. Live changes require publishing.
+
+- [x] Apply requested landing-page wording and new hard-weeks section without changing the story, footer, links or other pages; verified desktop/mobile, seven FAQ answers and unchanged destinations.
