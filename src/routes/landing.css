@@ -5,6 +5,7 @@
   --acc: #685D54;
   --ink: #232323;
   --line: rgba(35,35,35,.16);
+  --dark-acc: #cbbfae;
   box-sizing: border-box;
   color-scheme: light;
   margin: 0;
@@ -70,7 +71,8 @@
 .journal-site .band .step .box { background: var(--bg); }
 .journal-site .dark { background: var(--ink); color: #FBF7F4; }
 .journal-site .dark .eye,
-.journal-site .dark em { color: #cbbfae; }
+.journal-site .dark h2,
+.journal-site .dark em { color: var(--dark-acc); }
 .journal-site .dark ul { list-style: none; padding: 0; margin: 26px 0 0; }
 .journal-site .dark li { display: flex; gap: 14px; padding: 15px 0; border-top: 1px solid rgba(251,247,244,.2); }
 .journal-site .tick { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #FBF7F4; color: var(--ink); display: grid; place-items: center; font-size: .7rem; font-weight: 700; margin-top: 3px; }
