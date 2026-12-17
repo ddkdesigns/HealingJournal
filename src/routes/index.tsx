@@ -107,17 +107,17 @@ function Index() {
 
           <div className="step">
             <div><span className="n">01</span><h3>Write It Out</h3><p>Start with a guided prompt or write freely. Use Let It Out for the text you’ll never send. Your entries stay on your device.</p></div>
-            <div className="box"><div className="ph phone" role="img" aria-label="App screen placeholder: Journal"><PhotoPlaceholder label="Journal preview" /></div></div>
+            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Journal"><PhotoPlaceholder label="Journal preview" /></div></div>
           </div>
 
           <div className="step r">
             <div><span className="n">02</span><h3>Find The Words</h3><p>Trauma, the nervous system and the patterns behind how we feel, explained in plain language. Plus a Breakup Guide for the hard weeks.</p></div>
-            <div className="box"><div className="ph phone" role="img" aria-label="App screen placeholder: Learn"><PhotoPlaceholder label="Learn preview" /></div></div>
+            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Learn"><PhotoPlaceholder label="Learn preview" /></div></div>
           </div>
 
           <div className="step">
             <div><span className="n">03</span><h3>Calm Your Body</h3><p>When it’s too much, slow down with guided breathing, grounding, a body scan and calming sounds. An SOS tool is always one tap away.</p></div>
-            <div className="box"><div className="ph phone" role="img" aria-label="App screen placeholder: Regulate"><PhotoPlaceholder label="Regulate preview" /></div></div>
+            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Regulate"><PhotoPlaceholder label="Regulate preview" /></div></div>
           </div>
         </div>
       </section>
