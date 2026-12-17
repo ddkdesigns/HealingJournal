@@ -3,7 +3,6 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { PhotoPlaceholder } from '@/components/PhotoPlaceholder';
 import pocketPhoto from '@/assets/healing_journal_hero_pocket.jpg.asset.json';
-import phonePhoto from '@/assets/healing_journal_regulate_lifestyle.jpg.asset.json';
 import founderPhoto from '@/assets/healing_journal_founder_bw.jpg.asset.json';
 import './landing.css';
 
@@ -108,7 +107,7 @@ function Index() {
 
           <div className="step">
             <div><span className="n">01</span><h3>Write It Out</h3><p>Start with a guided prompt or write freely. Use Let It Out for the text you’ll never send. Your entries stay on your device.</p></div>
-            <div className="box"><div className="ph phone" role="img" aria-label="App screen placeholder: Journal"><LandingPhoto src={phonePhoto.url} alt="The Healing Journal journal tools on a phone" label="Journal preview" /></div></div>
+            <div className="box"><div className="ph phone" role="img" aria-label="App screen placeholder: Journal"><PhotoPlaceholder label="Journal preview" /></div></div>
           </div>
 
           <div className="step r">
