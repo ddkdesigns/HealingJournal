@@ -7,3 +7,6 @@
 - [x] Match website branding/icons to the real app logo and set a logo-based shared-link preview; verified logo, icons, metadata, and desktop/mobile layouts. Live changes require publishing.
 
 - [x] Apply requested landing-page wording and new hard-weeks section without changing the story, footer, links or other pages; verified desktop/mobile, seven FAQ answers and unchanged destinations.
+
+- [x] Link footer Privacy Policy and Terms of Use to the app, and replace disclaimer with the complete uploaded sections.
+- [ ] Add Limitation of Liability once Pam supplies the cut-off paragraph ending.
