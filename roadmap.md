@@ -10,3 +10,5 @@
 
 - [x] Link footer Privacy Policy and Terms of Use to the app, and replace disclaimer with the complete uploaded sections.
 - [x] Add Limitation of Liability with Pam’s supplied paragraph ending.
+
+- [x] Replace external footer privacy/terms destinations with local pages containing Pam’s attached legal documents.

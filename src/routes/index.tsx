@@ -204,7 +204,7 @@ function Index() {
 
       <footer>
         <div className="wrap c">
-          <p><a href="https://thehealingjournal.lovable.app/privacy">Privacy Policy</a><a href="https://thehealingjournal.lovable.app/terms">Terms of Use</a><Link to="/disclaimer">Disclaimer</Link></p>
+          <p><Link to="/privacy">Privacy Policy</Link><Link to="/terms">Terms of Use</Link><Link to="/disclaimer">Disclaimer</Link></p>
           <p className="soft" style={{ maxWidth: '32em', margin: '0 auto 1em' }}>For adults 18+. Educational and reflective only. Not therapy, medical advice, diagnosis or treatment.</p>
           <p className="soft">© 2026 The Healing Journal</p>
         </div>
