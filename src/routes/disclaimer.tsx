@@ -59,6 +59,10 @@ function DisclaimerPage() {
             <h2 className="font-display mb-2" style={{ fontSize: 24 }}>Age Requirement</h2>
             <p>This application is intended for users aged 18 and older. By using this app you confirm that you meet this age requirement.</p>
           </section>
+          <section>
+            <h2 className="font-display mb-2" style={{ fontSize: 24 }}>Limitation of Liability</h2>
+            <p>DDKDesignsCo and its owner(s) shall not be held liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of or inability to use this application.</p>
+          </section>
         </div>
       </div>
     </main>
