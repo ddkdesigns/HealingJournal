@@ -4,6 +4,9 @@ import { Button } from '@/components/ui/button';
 import { PhotoPlaceholder } from '@/components/PhotoPlaceholder';
 import pocketPhoto from '@/assets/healing_journal_hero_pocket.jpg.asset.json';
 import founderPhoto from '@/assets/healing_journal_founder_bw.jpg.asset.json';
+import writePhoto from '@/assets/healing_journal_write_it_out.jpg.asset.json';
+import learnPhoto from '@/assets/healing_journal_find_the_words.jpg.asset.json';
+import calmPhoto from '@/assets/healing_journal_calm_your_body.jpg.asset.json';
 import './landing.css';
 
 const APP_URL = 'https://thehealingjournal.lovable.app/';
@@ -42,7 +45,7 @@ function AccessLink({ children, variant = 'default' }: { children: React.ReactNo
   );
 }
 
-function LandingPhoto({ src, alt, label, className }: { src: string; alt: string; label: string; className?: string }) {
+function LandingPhoto({ src, alt, label, className, loading = 'eager' }: { src: string; alt: string; label: string; className?: string; loading?: 'eager' | 'lazy' }) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
@@ -54,6 +57,7 @@ function LandingPhoto({ src, alt, label, className }: { src: string; alt: string
       <img
         src={src}
         alt={alt}
+        loading={loading}
         ref={(image) => {
           if (image?.complete && image.naturalWidth > 0) setLoaded(true);
         }}
@@ -107,17 +111,17 @@ function Index() {
 
           <div className="step">
             <div><span className="n">01</span><h3>Write It Out</h3><p>Start with a guided prompt or write freely. Use Let It Out for the text you’ll never send. Your entries stay on your device.</p></div>
-            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Journal"><PhotoPlaceholder label="Journal preview" /></div></div>
+            <div className="box"><div className="ph step-preview"><LandingPhoto src={writePhoto.url} alt="Hands holding a phone with a guided journal prompt" label="Journal preview" loading="lazy" /></div></div>
           </div>
 
           <div className="step r">
             <div><span className="n">02</span><h3>Find The Words</h3><p>Trauma, the nervous system and the patterns behind how we feel, explained in plain language. Plus a Breakup Guide for the hard weeks.</p></div>
-            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Learn"><PhotoPlaceholder label="Learn preview" /></div></div>
+            <div className="box"><div className="ph step-preview"><LandingPhoto src={learnPhoto.url} alt="A phone showing Learn topics resting against a stack of books" label="Learn preview" loading="lazy" /></div></div>
           </div>
 
           <div className="step">
             <div><span className="n">03</span><h3>Calm Your Body</h3><p>When it’s too much, slow down with guided breathing, grounding, a body scan and calming sounds. An SOS tool is always one tap away.</p></div>
-            <div className="box"><div className="ph step-preview" role="img" aria-label="App screen placeholder: Regulate"><PhotoPlaceholder label="Regulate preview" /></div></div>
+            <div className="box"><div className="ph step-preview"><LandingPhoto src={calmPhoto.url} alt="Hands holding a phone showing breathing and grounding tools" label="Regulate preview" loading="lazy" /></div></div>
           </div>
         </div>
       </section>
