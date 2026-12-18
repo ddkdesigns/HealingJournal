@@ -82,6 +82,7 @@
 .journal-site .plans { display: grid; grid-template-columns: minmax(0,1fr); gap: 14px; margin-top: 30px; }
 .journal-site .plan { padding: 28px 22px; border: 1px solid var(--ink); background: var(--bg); }
 .journal-site .plan.inv { background: var(--ink); color: #FBF7F4; }
+.journal-site .plan.inv h3 { color: var(--bg); }
 .journal-site .plan.inv .btn { background: #FBF7F4; color: var(--ink); }
 .journal-site .amt { font: 400 3.6rem/1 "Playfair Display", serif; margin: 8px 0 4px; }
 .journal-site .plan ul { list-style: none; padding: 0; margin: 16px 0 24px; }
